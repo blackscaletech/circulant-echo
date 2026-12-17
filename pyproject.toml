@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "circulant-echo"
+version = "0.1.0"
+description = "Exact trajectory grouping and equitable refinement on prime-length rings"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "blackscaletech" }]
+classifiers = [
+    "Development Status :: 7 - Inactive",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = []
+keywords = ["circulant", "discrete dynamics", "graphs", "exact arithmetic"]
+
+[tool.setuptools]
+packages = ["circulant_echo"]
